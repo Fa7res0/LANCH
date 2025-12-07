@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    box-sizing: border-box;
+
+    text-decoration: none;
+    list-style: none;
+
+    position: relative;
+}
+
+body{
+    height: 100svh;
+    max-width: 100svw;
+    font-family: "Indie Flower", cursive;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 10px;
+}
+nav ul li a{
+    color: black;
+}
+
+.btn button {
+    background-color: rgb(65, 128, 210);
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+ .btn .sp{
+    background-color: white;
+    color: rgb(65, 128, 210);
+    border: 1px solid rgb(65, 128, 210);
+}
+
+.menu-icon{
+    display: none;
+}
+.about-us{
+    display: flex;
+    padding: 10px;
+}
+
+.about-us img{
+    width: 40%;
+}
+
+.right{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    justify-content: center;
+}
+
+.info{
+    display: flex;
+    gap: 10px;
+}
+
+.info .count{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.plans{
+    min-height: 80%;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px;
+}
+
+.card{
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0px 0px 10px rgb(128 128 128 / 70%);
+}
+
+.card .start{
+    padding: 10px 25px;
+    background-color:rgb(65, 128, 210) ;
+    color: white;
+    border-radius: 15px;
+    border: 1px solid rgb(65, 128, 210);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+i{
+    color:rgb(65, 128, 210) ;
+}
+
+@media(max-width:768px){
+    nav{
+        display: none;
+    }
+    .menu-icon{
+        display: block;
+        font-size: 28px;
+        
+    }
+    .about-us{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-us img{
+        width: 70%;
+    }
+
+    .right{
+        width: 80%;
+    }
+}
+
+
